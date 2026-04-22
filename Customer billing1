@@ -3,3 +3,6 @@ read item from 1 to n
 sum=sum+item
 end for
 print "sum"
+if sum>100 give 20% discount
+else
+no discount
